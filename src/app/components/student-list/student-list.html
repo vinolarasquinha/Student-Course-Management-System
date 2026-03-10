@@ -1,0 +1,76 @@
+<mat-card class="student-card">
+
+  <h1 class="page-title">🎓 Student Directory</h1>
+
+  <p class="page-subtitle">
+    Explore all registered students and their departments.
+  </p>
+
+  <div class="stats">
+    Total Students: {{ students.length }}
+  </div>
+
+  <!-- STUDENT GRID -->
+  <div class="student-grid">
+
+    <div
+      class="student-box"
+      *ngFor="let student of students"
+      (click)="selectStudent(student)"
+    >
+
+      <div class="avatar">
+        {{ student.name.charAt(0) }}
+      </div>
+
+      <h3>{{ student.name }}</h3>
+      <p class="dept">{{ student.department }}</p>
+
+    </div>
+
+  </div>
+
+  <!-- STUDENT DETAILS -->
+
+  <div *ngIf="selectedStudent" class="profile-card">
+
+    <div class="profile-header">
+
+      <div class="avatar-large">
+        {{ selectedStudent.name.charAt(0) }}
+      </div>
+
+      <div>
+        <h2>{{ selectedStudent.name }}</h2>
+        <p>{{ selectedStudent.department }}</p>
+      </div>
+
+    </div>
+
+    <div class="profile-info">
+
+      <div class="info-box">
+        <span>ID</span>
+        <p>{{ selectedStudent.id }}</p>
+      </div>
+
+      <div class="info-box">
+        <span>Semester</span>
+        <p>{{ selectedStudent.semester }} Semester</p>
+      </div>
+
+      <div class="info-box">
+        <span>Status</span>
+<p>{{selectedStudent.status}}</p>
+      </div>
+
+      <div class="info-box">
+        <span>Email</span>
+        <p>{{ selectedStudent.email }}</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</mat-card>

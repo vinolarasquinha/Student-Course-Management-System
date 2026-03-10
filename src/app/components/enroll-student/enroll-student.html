@@ -1,0 +1,43 @@
+<mat-card class="enroll-card">
+
+<h1 class="page-title">📝 Enroll Student</h1>
+
+<form (ngSubmit)="enrollStudent()">
+
+<mat-form-field appearance="outline" class="full-width">
+<mat-label>Name</mat-label>
+<input matInput [(ngModel)]="name" name="name">
+</mat-form-field>
+
+<mat-form-field appearance="outline" class="full-width">
+<mat-label>Department</mat-label>
+
+<mat-select [(ngModel)]="department" name="department">
+
+<mat-option value="Computer Science">Computer Science</mat-option>
+<mat-option value="Electronics">Electronics</mat-option>
+<mat-option value="Mechanical">Mechanical</mat-option>
+<mat-option value="Civil">Civil</mat-option>
+<mat-option value="Information Technology">Information Technology</mat-option>
+
+</mat-select>
+
+</mat-form-field>
+
+<mat-form-field appearance="outline" class="full-width">
+<mat-label>Semester</mat-label>
+<input matInput type="number" [(ngModel)]="semester" name="semester">
+</mat-form-field>
+
+<mat-form-field appearance="outline" class="full-width">
+<mat-label>Email</mat-label>
+<input matInput [(ngModel)]="email" name="email">
+</mat-form-field>
+
+<button mat-raised-button color="primary">
+Enroll Student
+</button>
+
+</form>
+
+</mat-card>

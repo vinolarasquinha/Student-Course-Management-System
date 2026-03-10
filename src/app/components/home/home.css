@@ -1,0 +1,109 @@
+/* Home Container */
+.home-wrapper{
+text-align:center;
+padding:40px 20px;
+}
+
+/* Main Title */
+.main-title{
+font-size:40px;
+font-weight:600;
+background:linear-gradient(90deg,#1e3c72,#2a5298);
+
+-webkit-background-clip:text;
+background-clip:text;
+-webkit-text-fill-color:transparent;
+
+line-height:1.4;
+padding-top:8px;
+margin-bottom:15px;
+}
+
+/* Description Text */
+.description{
+max-width:800px;
+margin:auto;
+margin-bottom:50px;
+color:#444;
+font-size:20px;
+font-family:'Playfair Display',serif;
+line-height:1.6;
+}
+
+/* Cards Container */
+.cards{
+display:flex;
+justify-content:center;
+gap:40px;
+flex-wrap:wrap;
+margin-top:50px;
+}
+
+/* Card Styling */
+.card{
+width:260px;
+padding:30px;
+border-radius:12px;
+box-shadow:0 8px 20px rgba(0,0,0,0.1);
+transition:0.3s;
+cursor:pointer;
+color:white;
+}
+
+/* Card Hover Effect */
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 12px 25px rgba(0,0,0,0.2);
+}
+
+/* Card Gradients */
+.card:nth-child(1){
+background:linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.card:nth-child(2){
+background:linear-gradient(135deg,#43cea2,#185a9d);
+}
+
+.card:nth-child(3){
+background:linear-gradient(135deg,#ff758c,#ff7eb3);
+}
+
+/* Card Titles */
+.card h2{
+color:black;
+font-size:22px;
+font-weight:600;
+margin-bottom:10px;
+}
+
+/* Card Description */
+.card p{
+color:#f1f1f1;
+font-size:14px;
+line-height:1.5;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:30px;
+margin-bottom:40px;
+}
+
+.stat-card{
+background:white;
+padding:20px 40px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.stat-card h2{
+font-size:30px;
+color:#2c4a7a;
+}
+
+.stat-card p{
+color:#555;
+}

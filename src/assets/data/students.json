@@ -1,0 +1,37 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Sharma",
+    "department": "Computer Science",
+    "semester": 5,
+    "email": "rahul.sharma@university.edu"
+  },
+  {
+    "id": 2,
+    "name": "Ananya Reddy",
+    "department": "Electronics",
+    "semester": 4,
+    "email": "ananya.reddy@university.edu"
+  },
+  {
+    "id": 3,
+    "name": "Arjun Mehta",
+    "department": "Mechanical",
+    "semester": 6,
+    "email": "arjun.mehta@university.edu"
+  },
+  {
+    "id": 4,
+    "name": "Priya Nair",
+    "department": "Information Technology",
+    "semester": 3,
+    "email": "priya.nair@university.edu"
+  },
+  {
+    "id": 5,
+    "name": "Karthik Iyer",
+    "department": "Civil",
+    "semester": 7,
+    "email": "karthik.iyer@university.edu"
+  }
+]

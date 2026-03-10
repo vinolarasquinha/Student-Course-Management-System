@@ -1,0 +1,65 @@
+/* Page Centering */
+
+.course-card{
+max-width:900px;
+margin:60px auto;
+padding:40px;
+border-radius:15px;
+box-shadow:0 8px 25px rgba(0,0,0,0.1);
+background:white;
+}
+
+/* Title */
+
+.page-title{
+font-size:32px;
+font-weight:600;
+margin-bottom:10px;
+color:#1a237e;
+}
+
+/* Subtitle */
+
+.page-subtitle{
+color:#6c757d;
+margin-bottom:30px;
+font-size:15px;
+}
+
+/* Course Grid */
+
+.course-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+/* Course Cards */
+
+.course-box{
+background:#f5f7fb;
+padding:25px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.course-box:hover{
+transform:translateY(-5px);
+}
+
+/* Subject Name Color */
+
+.course-box h3{
+color:#5a67d8;   /* same color for all subjects */
+font-weight:600;
+margin-bottom:10px;
+}
+
+/* Department & Credits */
+
+.course-box p{
+color:black;
+font-size:14px;
+}
